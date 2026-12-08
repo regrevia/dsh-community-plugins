@@ -1803,5 +1803,48 @@
     "npm": "dsh-inner-browser-use",
     "category": "tools",
     "subcategory": "browser"
+  },  {
+    "id": "oxrail-dsh",
+    "name": "Oxrail 浏览器控制",
+    "nameEn": "Oxrail Browser Control",
+    "author": "regrevia",
+    "description": "借你已登录的 Chrome 给 agent 用，四十个浏览器工具跑在 MCP stdio 上：按字符预算读页面，每个控件带着编号回来，点就是点那个编号。只要自己的 Chrome 开一个标签页，集中在可见的 Oxrail 组里，不经手的标签页不动。运行时随包，装完不用构建。",
+    "descriptionEn": "Drive the Chrome you are already signed in to, from the agent. Forty browser tools over MCP stdio: read a page under a character budget, get every control back with a number, and click by that number. It asks your own Chrome for one tab in a visible Oxrail group and never acts on a tab it did not open. The runtime ships with the package, so there is nothing to build.",
+    "repo": "https://github.com/regrevia/Oxrail",
+    "npm": "oxrail-dsh",
+    "category": "tools",
+    "subcategory": "browser"
+  },  {
+    "id": "oxrail",
+    "name": "Oxrail",
+    "nameEn": "Oxrail",
+    "author": "regrevia",
+    "description": "浏览器控制内核：把页面读成一份带编号的控件表，再按编号点回去。MCP 服务端、CLI 与 Chrome 扩展一体，DSH 之外也能单独跑。",
+    "descriptionEn": "The browser-control core: read a page as a numbered control list, then click back by number. MCP server, CLI and Chrome extension in one package, and it runs outside DSH too.",
+    "repo": "https://github.com/regrevia/Oxrail",
+    "npm": "oxrail",
+    "category": "tools",
+    "subcategory": "browser"
+  },  {
+    "id": "dsh-unlag",
+    "name": "不卡顿热重载",
+    "nameEn": "unlag Hot Reload",
+    "author": "regrevia",
+    "description": "改插件代码不用重启会话：工具、路由、界面热替换，模型上下文和会话状态都留着，等你的那几秒不再花在重启上。",
+    "descriptionEn": "Edit plugin code without restarting the session: tools, routes and UI swap in place while the model context and session state stay. The seconds you were waiting stop going to a restart.",
+    "repo": "https://github.com/regrevia/dsh-unlag",
+    "npm": "dsh-unlag",
+    "category": "tools",
+    "subcategory": "dev"
+  },  {
+    "id": "dsh-regrevia",
+    "name": "四件套一次装",
+    "nameEn": "regrevia Bundle",
+    "author": "regrevia",
+    "description": "一次装四件，给需要读网页也要动手的 agent：Envoy 读视频音频转写、PDF、Office 与登录后页面；Oxrail 借已登录的 Chrome，四十个带编号的浏览器工具；unlag 改插件代码不重启会话；inner-browser-use 把页面收进一个标签页。四件也能各自单装。",
+    "descriptionEn": "Four plugins in one install, for an agent that has to read the web and act on it: Envoy reads video and audio transcripts, PDFs, Office files and pages behind a login; Oxrail drives the Chrome you are already signed in to with forty numbered browser tools; unlag hot-reloads plugin code without a restart; inner-browser-use keeps the page in one tab. Each one also installs alone.",
+    "repo": "https://github.com/regrevia/dsh-regrevia",
+    "npm": "dsh-regrevia",
+    "category": "utility"
   }
 ]
