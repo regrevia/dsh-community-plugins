@@ -2607,7 +2607,7 @@
     "descriptionEn": "Four plugins in one install: envoy-dsh lets the agent read video, PDFs and pages that will not load; oxrail-dsh lets it click inside the Chrome you are already signed in to; dsh-unlag reloads plugin code without restarting the host; dsh-inner-browser-use adds page-structure reading. Each installs alone; this package binds them into one install.",
     "repo": "https://github.com/regrevia/dsh-regrevia",
     "npm": "dsh-regrevia",
-    "version": "0.1.9",
+    "version": "0.1.11",
     "category": "utility"
   },
   {
