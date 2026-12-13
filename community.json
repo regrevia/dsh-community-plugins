@@ -1804,4 +1804,16 @@
     "category": "tools",
     "subcategory": "browser"
   }
+,  {
+    "id": "dsh-unlag",
+    "name": "刷新按钮",
+    "nameEn": "Unlag Refresh",
+    "author": "regrevia",
+    "description": "DSH 桌面端自己的刷新按钮：改完插件不用重启整个应用，开久了卡了也点一下就走一遍插件加载；正在进行的会话不受影响，走不回原状就按原样恢复。启动预检会指出哪个插件的脚本没加载、为什么没加载。样式跟宿主主题，右键可调开关与位置。",
+    "descriptionEn": "A refresh button for DSH desktop: reload plugins after an edit without restarting the app, and use it when a long-running window slows down. Running conversations are preserved, and a reload that cannot reach the previous state is rolled back to it. A startup check names the plugin script that failed to load and why. Styled with the host theme, with a right-click menu for switches and position.",
+    "repo": "https://github.com/regrevia/dsh-unlag",
+    "npm": "dsh-unlag",
+    "category": "tools",
+    "subcategory": "dev"
+  }
 ]
